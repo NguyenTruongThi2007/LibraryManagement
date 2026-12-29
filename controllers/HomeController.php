@@ -1,0 +1,4 @@
+<?php
+class HomeController extends Controller {
+    public function index(): void { $this->render('home/index', 'Library Management System'); }
+}
